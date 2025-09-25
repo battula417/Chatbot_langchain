@@ -1,0 +1,51 @@
+# Core LangChain packages
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-chroma
+langchain_huggingface
+langchain-text-splitters
+langchain-openai
+
+# Vector databases and embeddings
+chromadb
+sentence_transformers
+faiss-cpu
+
+# API and web requests
+requests
+python-dotenv
+
+# Document processing
+pypdf
+pymupdf
+arxiv
+
+# Data processing
+pandas
+numpy
+duckdb
+numexpr
+
+# Search and retrieval
+duckduckgo_search==5.3.1b1
+validators==0.28.1
+
+# YouTube integration
+youtube_transcript_api
+pytube
+
+# Database
+mysql-connector-python
+
+# Jupyter notebook support
+ipykernel
+jupyter
+ipywidgets
+
+# AI/ML models
+openai
+transformers
+huggingface_hub
+tokenizers
